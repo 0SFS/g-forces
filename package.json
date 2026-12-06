@@ -10,6 +10,10 @@
       "source": "./src/gForce.ts",
       "default": "./src/gForce.ts"
     },
+    "./localAcceleration": {
+      "source": "./src/localAcceleration.ts",
+      "default": "./src/localAcceleration.ts"
+    },
     "./gMeter": {
       "source": "./src/gMeter.ts",
       "default": "./src/gMeter.ts"
